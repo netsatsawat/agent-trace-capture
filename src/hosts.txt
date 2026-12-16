@@ -1,0 +1,17 @@
+api.openai.com
+cloud.langfuse.com
+us.cloud.langfuse.com
+api.smith.langchain.com
+logfire-us.pydantic.dev
+logfire-eu.pydantic.dev
+logfire-api.pydantic.dev
+o0.ingest.sentry.io
+o0.ingest.us.sentry.io
+agento11y-prod-us-east-0.grafana.net
+app.phoenix.arize.com
+llmobs-intake.datadoghq.com
+instrumentation-telemetry-intake.datadoghq.com
+api.datadoghq.com
+http-intake.logs.datadoghq.com
+trace.agent.datadoghq.com
+public-trace-http-intake.logs.datadoghq.com

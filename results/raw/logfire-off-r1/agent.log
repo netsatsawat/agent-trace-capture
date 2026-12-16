@@ -1,0 +1,27 @@
+Exception in thread check_logfire_token:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/usr/local/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/logfire/lib/python3.12/site-packages/logfire/_internal/config.py", line 1437, in check_tokens
+    validated_credentials = self._initialize_credentials_from_token(token)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/logfire/lib/python3.12/site-packages/logfire/_internal/config.py", line 1942, in _initialize_credentials_from_token
+    return LogfireCredentials.from_token(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/logfire/lib/python3.12/site-packages/logfire/_internal/config.py", line 2211, in from_token
+    project_name=data['project_name'],
+                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'project_name'
+18:00:29.148 OpenAI Agents trace: Agent workflow
+18:00:29.148   Task: Agent workflow
+18:00:29.149     Agent run: 'Support agent'
+18:00:29.149       Turn 1 for agent Support agent
+18:00:29.170         Responses API with 'gpt-5.6-luna'
+18:00:29.270         Function: lookup_customer
+18:00:29.271       Turn 2 for agent Support agent
+18:00:29.272         Responses API with 'gpt-5.6-luna'
+tool returned the record
+agent reply ok
+exit 0
