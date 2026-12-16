@@ -1,0 +1,4 @@
+Run compression is not enabled. Please update to the latest version of LangSmith. Falling back to regular multipart ingestion.
+tool returned the record
+agent reply ok
+exit 0
